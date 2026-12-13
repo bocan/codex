@@ -30,9 +30,9 @@
     "express-rate-limit": "^8.7.1",
     "express-session": "^1.19.0",
     "helmet": "^8.3.0",
-    "lucide-react": "^1.64.0",
+    "lucide-react": "^1.89.0",
     "morgan": "^1.12.1",
-    "simple-git": "^4.0.2",
+    "simple-git": "^4.3.0",
     "tsx": "^4.23.15",
     "zustand": "^5.0.16"
   },
@@ -42,9 +42,9 @@
     "@types/bcrypt": "^6.0.0",
     "@types/express-session": "^1.19.0",
     "@types/morgan": "^1.9.10",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.70.0",
-    "commit-and-tag-version": "^13.3.0",
+    "commit-and-tag-version": "^13.6.0",
     "concurrently": "^10.0.6",
     "eslint": "^10.13.0",
     "globals": "^17.13.0"
